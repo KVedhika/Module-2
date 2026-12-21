@@ -32,12 +32,13 @@ else:
  ``````
 ## Output
 Test Case 1:
-`````
+````
 Enter a number: 121
 The number is a palindrome
 ````
+
 Test Case 2:
-````
+`````
 Enter a number: 123
 The number is not a palindrome
 `````
